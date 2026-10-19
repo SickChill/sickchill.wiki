@@ -42,9 +42,10 @@ Read the IMPORTANT NOTE below before following any guides `SickChill Repository 
 
 ###### Debian/Ubuntu 15.x with systemd:
 
-Our Guide
+Our Guides for Linux, Debian, Ubuntu.
 
 - [SickChill installation Debian Ubuntu 14->22](SickChill-installation-Debian-Ubuntu-14-15-16)
+- [Ultimate SickChill Linux Guide](https://github.com/SickChill/sickchill/wiki/Ultimate-SickChill-Linux-Guide)
 
 ###### XBian
 
