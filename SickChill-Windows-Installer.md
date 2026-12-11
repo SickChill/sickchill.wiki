@@ -138,7 +138,9 @@ Here's a procedure that should enable updating from Pypi SickChill to newer.
 [Windows guide](https://github.com/SickChill/sickchill/wiki/SickChill-Windows-Installer)
 
 First are you installing master or develop branch?
+
 *Master Note*
+
 You can install from zip without installing Git.
 Otherwise install [Git for windows](https://git-scm.com/install/windows) with option “Git from the command line and also from 3rd-party software”
 
