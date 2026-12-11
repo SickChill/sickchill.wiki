@@ -146,8 +146,11 @@ Otherwise install [Git for windows](https://git-scm.com/install/windows) with op
 **Preparation**
 1. Backup SC and ensure the zip file is in a safe location.
 2. Stop SC if running by
+
    a) Closing all open SC browser tabs
-   b) Run `Admin CMD` prompt `C:\SickChill\Installer\nssm.exe stop SickChill` 
+
+   b) Run `Admin CMD` prompt `C:\SickChill\Installer\nssm.exe stop SickChill`
+
    c) Wait for SickChill to stop.
 3. Uninstall old version (as packages needs to be rebuilt in the new 3.14 folder).
 
