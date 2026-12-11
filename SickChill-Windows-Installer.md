@@ -131,3 +131,59 @@ In case you prefer to do the installation manually, then you can have a look at 
 
 `Official Windows installer:`  
 https://github.com/SickChill/SickChillInstaller
+
+## Manually install non Pypi version for Windows
+
+Here's a procedure that should enable updating from Pypi SickChill to newer.
+[Windows guide](https://github.com/SickChill/sickchill/wiki/SickChill-Windows-Installer)
+
+First are you installing master or develop branch?
+*Master Note*
+You can install from zip without installing Git.
+Otherwise install [Git for windows](https://git-scm.com/install/windows) with option “Git from the command line and also from 3rd-party software”
+
+
+**Preparation**
+1. Backup SC and ensure the zip file is in a safe location.
+2. Stop SC if running by
+   a) Closing all open SC browser tabs
+   b) Run `Admin CMD` prompt `C:\SickChill\Installer\nssm.exe stop SickChill` 
+   c) Wait for SickChill to stop.
+3. Uninstall old version (as packages needs to be rebuilt in the new 3.14 folder).
+
+
+**Main SETUP for Python 3.14**
+This installs Python 3.14.11 and SickChill from PyPi (2024.3.1)
+1. Download SickChill windows installer and put in `C:\folderA\` (folderA name can be anything, used for convenience). 
+2. Download the PR 52 [seed.ini](https://github.com/BKSteve/windows-sickchill/blob/Python-3.14.11/seed.ini) and save as `C:\folderA\seed.ini`
+3. Run standard `CMD` prompt and `CD C:\` as this will install as your current user.
+4. Run the installer `C:\folderA\SickChillInstaller.exe /SEED=C:\folderA\seed.ini` [this will use the updated PR 52 file not GitHub SC master version and load Python 3.14.11]
+
+**Main Version Install**
+
+5. Open `Admin CMD` and `CD C:\SickChill`
+6. Stop SC Prep 2. a),b),c) above: `C:\SickChill\Installer\nssm.exe stop SickChill` 
+
+*A) Master install without Git.*
+
+7. C:\SickChill\Python3\tools\python.exe -m pip install --force-reinstall "https://github.com/SickChill/SickChill/archive/refs/tags/2026.11.23.zip"
+
+OR
+
+*B) Develop install using Git.*
+
+7. Install Develop branch - `C:\SickChill\Python3\tools\python.exe -m pip install --force-reinstall git+https://github.com/SickChill/SickChill.git@develop`
+
+   Note `@develop` can be changed to other branch or left off for master.
+
+*Continued*
+
+8. Restart - `C:\SickChill\Installer\nssm.exe start SickChill`
+9. Open SC and check [Help & Info](http://localhost:8081/config/)
+10. If showing a "Revision: develop@ ######" then restore your backup.
+
+**Future updates**
+
+Just do steps 5 to 9 as 1 to 4 are for python 3.14 installation.
+
+
