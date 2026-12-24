@@ -171,7 +171,7 @@ This installs Python 3.14.11 and SickChill from PyPi (2024.3.1)
 
 *A) Master install without Git.*
 
-7. C:\SickChill\Python3\tools\python.exe -m pip install --force-reinstall "https://github.com/SickChill/SickChill/archive/refs/tags/2026.12.12.zip"
+7. C:\SickChill\Python3\tools\python.exe -m pip install --force-reinstall "https://github.com/SickChill/SickChill/archive/refs/tags/2026.12.24.zip"
 
 OR
 
